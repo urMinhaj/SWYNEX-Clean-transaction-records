@@ -1,0 +1,19 @@
+Task 01 - Data Quality & Reconciliation Log
+Source file: retail-sales-raw.csv
+
+Row Counts:
+- Raw rows: 525
+- Exact duplicates removed: 25
+- Quarantined rows: 17
+- Clean rows: 483
+- Reconciliation check: 483 + 25 + 17 = 525 (Matches raw: True)
+
+Data Issues Found (post-deduplication):
+- Invalid dates: 10
+- Missing unit_price: 8
+- Category labels cleaned: ['Accessories', 'Electronics', 'Home', 'Office']
+
+Summary Metrics:
+- Valid non-returned orders: 444
+- Valid returned orders: 39
+- Total net revenue: 699180.0

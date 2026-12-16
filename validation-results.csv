@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Remove exact duplicates, trim categories, quarantine invalid dates/missing prices, calculate net revenue, reconcile 525 rows.","Removed 25 duplicates, quarantined 17 rows, kept 483 clean rows (net revenue: 699180.0). Total reconciled: 525.",PASS,"retail-sales-clean.csv, quarantined-records.csv, quality-log.txt"
+T02,Missing or empty input,Handle 0-row dataframe without throwing errors.,Tested with 0-row dataframe; script ran cleanly without errors.,PASS,Colab notebook test cell (0-row check)
+T03,Constraint violation,"Flag invalid dates (e.g., 2026-02-30) and missing unit_price values for quarantine.",Flagged 2 synthetic test records and quarantined 17 records from raw dataset.,PASS,quarantined-records.csv
